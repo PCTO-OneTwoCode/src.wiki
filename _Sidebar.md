@@ -1,1 +1,1 @@
-You can find some information about [us](https://github.com/PCTO-OneTwoCode/about-us) 
+Here you can find some information about [us](https://github.com/PCTO-OneTwoCode/about-us) 
