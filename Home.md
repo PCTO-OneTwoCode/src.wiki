@@ -12,6 +12,12 @@ The goal is to select, through the motion of the object, a mathematical operatio
 
 The player must select one of the solutions and if the result is correct the game will continue for 5 times, otherwise, if the player misses one of these answers the player will lose.
 
+<img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/816631940874502175/unknown.png" alt="" width="487" data-align="center">
+
+<img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/816631920204316702/unknown.png" alt="" data-align="center" width="487">
+
+<img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/816632039700037632/unknown.png" alt="" data-align="center" width="487">
+
 The game is set in the old west, so the animations and clothing reflect the place chosen.
 
 The movement of the sprites will be such as to emulate a gunfight between bandits: every time the player responds correctly will go one step further and if he manages to answer 5 questions correctly then shoot the opponent, otherwise if he makes a mistake, the opponent will shoot the player.
