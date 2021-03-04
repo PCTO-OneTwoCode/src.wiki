@@ -1,0 +1,1 @@
+You can find some information about [us](https://github.com/PCTO-OneTwoCode/about-us) 
