@@ -6,11 +6,18 @@
 
 Our team is committed to the creation of a game to make more fun and inclusive rehabilitation activities for people with **multiple sclerosis**.
 
-Our game uses **Pygame** and **OpenCV** to manage the input system. Through the tracking of an object with a specific color we can move a select what we desire in the screen.
+## Used Technologies
 
+Our game uses **Pygame** for the graphic part and **OpenCV** to manage the input system. 
 The start menu we build use speechToText technology, so then just say the keyword and the game will start or you can exit the execution or turn off the volume of the game.
 
-#### The **Goal** of the game is to select the mathematical operation to be solved and, within a certain time, to select the answer, and then, if the answer is correct, to move on to the next question.
+## Control
+
+Through the tracking of an object with a specific color we can move a select what we desire in the screen.
+
+## Game Logic
+
+### The **Goal** of the game is to select the mathematical operation to be solved and, within a certain time, to select the answer, and then, if the answer is correct, to move on to the next question.
 
 The player must select one of the solutions and if the result is correct the game will continue for 5 times, otherwise, if the player misses one of these answers the player will lose.
 
