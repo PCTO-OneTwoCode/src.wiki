@@ -25,3 +25,5 @@ The movement of the sprites will be such as to emulate a gunfight between bandit
 
 ## Game over
 <img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/816632039700037632/unknown.png" alt="" data-align="center" width="487">
+
+### We would like to thank IIT, Associazione Italiana Sclerosi Multipla, Università di Genova and Wondertech for the opportunity offered to us
