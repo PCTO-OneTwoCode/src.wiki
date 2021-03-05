@@ -1,0 +1,1 @@
+We would like to thank IIT, Associazione Italiana Sclerosi Multipla, Università di Genova and Wondertech for the opportunity offered to us
