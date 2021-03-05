@@ -23,18 +23,20 @@ The player must select one of the solutions and if the result is correct the gam
 
 The game is set in the old west, so the animations and clothing reflect the place chosen.
 
+## Graphic
+
 The movement of the sprites will be such as to emulate a gunfight between bandits: every time the player responds correctly will go one step further and if he manages to answer 5 questions correctly then shoot the opponent, otherwise if he makes a mistake, the opponent will shoot the player.
 
-## Main Menu
+### Main Menu
 <img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/816631940874502175/unknown.png" alt="" width="487" data-align="center">
 
-## Question screen
+### Question screen
 <img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/817364158755373096/domanda.png" alt="" data-align="center" width="487">
 
-## Answer screen
+### Answer screen
 <img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/817364162690547752/risposta.png" alt="" data-align="center" width="487">
 
-## Game over
+### Game over
 <img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/816632039700037632/unknown.png" alt="" data-align="center" width="487">
 
-### We would like to thank IIT, Associazione Italiana Sclerosi Multipla, Università di Genova and Wondertech for the opportunity offered to us
+#### We would like to thank IIT, Associazione Italiana Sclerosi Multipla, Università di Genova and Wondertech for the opportunity offered to us
