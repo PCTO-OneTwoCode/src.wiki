@@ -9,6 +9,8 @@
 * give permissions to the setup: `chmod +x setup.sh`
 * run setup with sudo permissions: `sudo setup.sh`
 
+[![asciicast](https://asciinema.org/a/397436.svg)](https://asciinema.org/a/397436)
+
 #### Manual install (Debian-based):
 * update packages: `sudo apt update`
 * install python 3: `sudo apt install python3`
