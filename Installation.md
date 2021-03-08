@@ -9,7 +9,7 @@
 * give permissions to the setup: `chmod +x setup.sh`
 * run setup with sudo permissions: `sudo setup.sh`
 
-[![asciicast](https://asciinema.org/a/397436.svg)](https://asciinema.org/a/397436)
+<script id="asciicast-397436" src="https://asciinema.org/a/397436.js" async></script>
 
 #### Manual install (Debian-based):
 * update packages: `sudo apt update`
