@@ -28,13 +28,13 @@ The game is set in the old west, so the animations and clothing reflect the plac
 The movement of the sprites will be such as to emulate a gunfight between bandits: every time the player responds correctly will go one step further and if he manages to answer 5 questions correctly then shoot the opponent, otherwise if he makes a mistake, the opponent will shoot the player.
 
 ### Main Menu
-<img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/816631940874502175/unknown.png" alt="" width="487" data-align="center">
+<img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/818759201119404042/unknown.png" alt="" width="487" data-align="center">
 
 ### Question screen
-<img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/817364158755373096/domanda.png" alt="" data-align="center" width="487">
+<img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/818757123612737567/unknown.png" alt="" data-align="center" width="487">
 
 ### Answer screen
-<img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/817364162690547752/risposta.png" alt="" data-align="center" width="487">
+<img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/818757244630859796/unknown.png" alt="" data-align="center" width="487">
 
 ### Game over
 <img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/816632039700037632/unknown.png" alt="" data-align="center" width="487">
