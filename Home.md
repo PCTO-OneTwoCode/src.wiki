@@ -10,6 +10,8 @@ Our team is committed to the creation of a game to make more fun and inclusive r
 
 Our game uses **Pygame** for the graphic part and **OpenCV** to manage the input system. 
 The start menu we build use speechToText technology, so then just say the keyword and the game will start or you can exit the execution or turn off the volume of the game.
+![](https://i.morioh.com/cc258eef01.png)
+![](https://cdn.discordapp.com/attachments/816631707817869323/818761152510427146/443-4431002_opencv-python-logo-python-opencv-hd-png-download.png)
 
 ## Control
 
