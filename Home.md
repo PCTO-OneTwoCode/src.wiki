@@ -40,8 +40,8 @@ The movement of the sprites will be such as to emulate a gunfight between bandit
 <img title="" src="https://cdn.discordapp.com/attachments/816631707817869323/816632039700037632/unknown.png" alt="" data-align="center" width="487">
 
 #### We would like to thank:
-* IIT
-* Associazione Italiana Sclerosi Multipla
-* Università di Genova
-* Wondertech
+* [IIT](https://www.iit.it) (Giacinto Barresi, Carlo Canali)
+* [Associazione Italiana Sclerosi Multipla](https://www.aism.it) (Jessica Podda)
+* [Università di Genova](https://unige.it/it/) (Prof. Riccardo Berta)
+* [Wondertech](http://www.wondertechweb.com) (Giuseppe Gioco, Ivan Carmosino)
 #### For the opportunity offered to us
