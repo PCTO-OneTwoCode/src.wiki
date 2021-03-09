@@ -27,5 +27,5 @@
 
 * cd into the folder `cd src/`
 * run main.py `python main.py`
-* you can change the screen size by changing the values ​​in the main.py file at this line `screen = pygame.display.set_mode((1000,600))`
+* You can change some value from the `config.py` file
 
