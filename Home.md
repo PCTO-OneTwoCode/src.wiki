@@ -11,9 +11,6 @@ Our team is committed to the creation of a game to make more fun and inclusive r
 Our game uses **Pygame** for the graphic part and **OpenCV** to manage the input system. 
 The start menu we build use speechToText technology, so then just say the keyword and the game will start or you can exit the execution or turn off the volume of the game.
 
-<img title="" src="https://i.morioh.com/cc258eef01.png" alt="" data-align="center" width="286">
-
-
 ## Control
 
 Through the tracking of an object with a specific color we can move a select what we desire in the screen.
