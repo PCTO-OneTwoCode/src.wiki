@@ -13,7 +13,7 @@ The start menu we built uses speechToText technology, so the system will recogni
 
 ## Control
 
-Through the tracking of an object with a specific color we can move on the screen and select what we desire.
+Through the tracking of an object with a specific color we can move a pointer on the screen and select what we desire.
 
 ## Game Logic
 
