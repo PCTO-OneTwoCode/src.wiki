@@ -23,6 +23,9 @@ The player must select one of the solutions and if the result is correct the gam
 
 The game is set in the Far West, so the animations and clothing reflect the place chosen.
 
+## FAQ
+We have a Frequently Asked Question [here](https://github.com/PCTO-OneTwoCode/about-us/blob/main/FAQ.md) for respond to common question
+
 ## Graphic
 
 The movement of the sprites will be such as to emulate a gunfight between bandits: every time the player responds correctly will go one step further and if he manages to answer 5 questions correctly then shoot the opponent, otherwise if he makes a mistake, the opponent will shoot the player.
