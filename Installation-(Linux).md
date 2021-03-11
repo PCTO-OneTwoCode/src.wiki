@@ -9,8 +9,7 @@
 * give permissions to the setup: `chmod +x setup.sh`
 * run setup with sudo permissions: `sudo setup.sh`
 
-
-<img title="asciicast" src="https://asciinema.org/a/397436" alt="https://asciinema.org/a/397436.svg" data-align="center" width="400">
+<img title="asciicast" src="https://asciinema.org/a/397436.svg" alt="https://asciinema.org/a/397436" data-align="center" width="400">
 
 #### Manual install (Debian-based):
 * update packages: `sudo apt update`
