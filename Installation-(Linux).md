@@ -10,7 +10,7 @@
 * run setup with sudo permissions: `sudo setup.sh`
 
 <p><a href="https://asciinema.org/a/397436">
-<img src="https://asciinema.org/a/397436.svg" alt="https://asciinema.org/a/397436" width="100" height="132">
+<img src="https://asciinema.org/a/397436.svg" alt="https://asciinema.org/a/397436" width="400" >
 </a></p>
 
 
