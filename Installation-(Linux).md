@@ -4,6 +4,7 @@
 
 ### Dependency
 #### Using setup (Linux):
+* install git: `sudo pacman -S git` `sudo apt install git`
 * clone repository: `git clone https://github.com/PCTO-OneTwoCode/src.git`
 * enter cloned directory: `cd src/`
 * give permissions to the setup: `chmod +x setup.sh`
