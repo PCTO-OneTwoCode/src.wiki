@@ -24,7 +24,7 @@ The player must select one of the solutions and if the result is correct the gam
 The game is set in the Far West, so the animations and clothing reflect the place chosen.
 
 ## FAQ
-We have a Frequently Asked Question [here](https://github.com/PCTO-OneTwoCode/about-us/blob/main/FAQ.md) for respond to common question
+We have a Frequently Asked Question [here](https://github.com/PCTO-OneTwoCode/src/wiki/FAQ) for respond to common question
 
 ## Graphic
 
