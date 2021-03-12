@@ -8,7 +8,7 @@ If you want to download the game you can get the zip file [here](https://github.
 
 ### How do i install the game?
 
-All the instruction (both Linux and Windows) can be found [here](https://github.com/PCTO-OneTwoCode/src/wiki) in the installation page.
+All the instruction (both Linux and Windows) can be found [here](https://github.com/PCTO-OneTwoCode/src/wiki/Installation-(Linux)) for Linux and [here](https://github.com/PCTO-OneTwoCode/src/wiki/Installation-(Windows)) for Windows.
 
 ### Do i need a constant internet connection? 
 
