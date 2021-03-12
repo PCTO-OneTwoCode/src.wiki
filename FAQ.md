@@ -4,7 +4,7 @@
 
 ### Where i can download the game?
 
-[Here](https://github.com/PCTO-OneTwoCode/src) you can find the download button.
+If you want to download the game you can get the zip file [here](https://github.com/PCTO-OneTwoCode/src/archive/main.zip)
 
 ### How do i install the game?
 
