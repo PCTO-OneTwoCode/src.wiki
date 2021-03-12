@@ -17,12 +17,14 @@
 
 #### Manual install (Debian-based):
 * update packages: `sudo apt update`
+* install git: `sudo apt install git`
 * install python 3: `sudo apt install python3`
 * install pip: `sudo apt install python3-pip`
 * install python dependencys: `sudo pip install -r requirements.txt`
 
 #### Manual install (Arch-based):
 * update packages: `sudo pacmam -Syyuu`
+* install git: `sudo pacman -S git`
 * install python 3: `sudo pacman -S python3`
 * install pip: `sudo pacman -S python-pip`
 * install python dependencys: `sudo pip install -r requirements.txt`
