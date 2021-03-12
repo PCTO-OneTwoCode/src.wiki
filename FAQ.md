@@ -16,4 +16,4 @@ Yes, the main menu use Google Cloud for the speech recognition, so without an in
 
 ### Can I resize the game window? 
 
-Yes, you can modify the `WINDOW_WIDTH=` and the `WINDOW_HEIGHT=` variable in the config.py file
+Yes, you can modify the `WINDOW_WIDTH=` and the `WINDOW_HEIGHT=` variable in the `config.py` file
